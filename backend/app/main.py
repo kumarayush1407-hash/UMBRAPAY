@@ -159,7 +159,7 @@ def create_app(database_path: Path = DATABASE_PATH, seed_demo: bool = True) -> F
     )
     application.add_middleware(
         CORSMiddleware,
-        allow_origins=["http://127.0.0.1:5173", "http://localhost:5173"],
+        allow_origins=["http://127.0.0.1:5173", "http://localhost:5173","https://umbrapay-six.vercel.app/"],
         allow_methods=["GET", "POST", "PATCH"],
         allow_headers=["*"],
     )
